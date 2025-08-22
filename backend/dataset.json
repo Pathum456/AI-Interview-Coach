@@ -1,0 +1,482 @@
+[
+  {
+    "category": "General Interview",
+    "question": "Tell me about yourself.",
+    "candidate_answer": "I am a dedicated professional with 5 years of experience in software development, specializing in web technologies.",
+    "score": 9.0
+  },
+  {
+    "category": "General Interview",
+    "question": "What are your greatest strengths?",
+    "candidate_answer": "I have strong analytical skills, great problem solving ability, and work well in teams.",
+    "score": 8.5
+  },
+  {
+    "category": "General Interview",
+    "question": "Where do you see yourself in 5 years?",
+    "candidate_answer": "I see myself growing into a leadership role, mentoring others and driving innovative projects forward.",
+    "score": 8.0
+  },
+  {
+    "category": "Python",
+    "question": "How do you manage dependencies in a Python project?",
+    "candidate_answer": "I use virtual environments along with tools like pip or poetry to manage dependencies efficiently.",
+    "score": 9.0
+  },
+  {
+    "category": "Python",
+    "question": "What is the difference between a list and a tuple in Python?",
+    "candidate_answer": "Lists are mutable, whereas tuples are immutable, which can have performance benefits in certain scenarios.",
+    "score": 8.5
+  },
+  {
+    "category": "Python",
+    "question": "What are decorators in Python?",
+    "candidate_answer": "Decorators allow you to modify the behavior of a function or class without permanently modifying it.",
+    "score": 8.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a closure in JavaScript?",
+    "candidate_answer": "A closure is a function that retains access to its lexical scope even when the function is executed outside that scope.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "Explain the event loop in JavaScript.",
+    "candidate_answer": "The event loop is a mechanism that enables JavaScript to perform non-blocking operations by offloading operations to the system kernel whenever possible.",
+    "score": 8.5
+  },
+  {
+    "category": "React",
+    "question": "What is JSX in React?",
+    "candidate_answer": "JSX is a syntax extension that allows you to write HTML-like code which gets transformed to JavaScript at runtime.",
+    "score": 9.0
+  },
+  {
+    "category": "React",
+    "question": "How does the virtual DOM work in React?",
+    "candidate_answer": "React creates an in-memory representation of the real DOM, compares differences, and updates only the parts that have changed.",
+    "score": 9.5
+  },
+  {
+    "category": "DevOps",
+    "question": "What is continuous integration?",
+    "candidate_answer": "Continuous integration involves automatically testing and merging code changes to detect problems early.",
+    "score": 9.0
+  },
+  {
+    "category": "DevOps",
+    "question": "What are containers and why are they useful?",
+    "candidate_answer": "Containers package software with its environment and dependencies, ensuring consistent deployment across different stages.",
+    "score": 8.5
+  },
+  {
+    "category": "System Design",
+    "question": "How would you design a URL shortening service?",
+    "candidate_answer": "I would design it with a key-value store, a hashing algorithm to generate short keys, and set up caching for scalability.",
+    "score": 9.0
+  },
+  {
+    "category": "System Design",
+    "question": "Explain how to design a scalable chat service.",
+    "candidate_answer": "A scalable chat service can be built using message queues, web sockets for real-time communication, and sharding databases to distribute load.",
+    "score": 9.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "Explain the event loop in JavaScript.",
+    "candidate_answer": "The event loop is a mechanism that enables JavaScript to perform non-blocking operations by offloading operations to the system kernel whenever possible.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are closures in JavaScript?",
+    "candidate_answer": "Closures are functions that remember their outer scope variables even after the outer function has executed.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is hoisting in JavaScript?",
+    "candidate_answer": "Hoisting is JavaScript's behavior of moving variable and function declarations to the top of their containing scope before execution.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between var, let, and const?",
+    "candidate_answer": "var is function-scoped, let and const are block-scoped; const cannot be reassigned.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a promise and how does it work?",
+    "candidate_answer": "A promise represents a value that may be available now or in the future, allowing asynchronous code to be handled more cleanly.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is async/await in JavaScript?",
+    "candidate_answer": "Async/await allows writing asynchronous code in a synchronous style, making it easier to read and maintain.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between == and ===?",
+    "candidate_answer": "== checks for equality with type coercion, === checks for equality without type coercion.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is event delegation?",
+    "candidate_answer": "Event delegation is a technique where a single event listener is added to a parent element to handle events for its children.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are arrow functions and how are they different from regular functions?",
+    "candidate_answer": "Arrow functions have a shorter syntax and do not have their own this binding.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a callback function?",
+    "candidate_answer": "A callback function is a function passed as an argument to another function, executed after some operation has finished.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between synchronous and asynchronous code?",
+    "candidate_answer": "Synchronous code executes sequentially, asynchronous code allows other operations to run while waiting for long tasks to complete.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between null and undefined?",
+    "candidate_answer": "null represents an intentional absence of value, undefined means a variable has been declared but not assigned.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the purpose of the 'this' keyword?",
+    "candidate_answer": "'this' refers to the object that is executing the current function, context-dependent.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are JavaScript data types?",
+    "candidate_answer": "JavaScript data types include Number, String, Boolean, Object, Null, Undefined, and Symbol.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between call, apply, and bind?",
+    "candidate_answer": "call invokes a function with a given this and arguments, apply uses an array of arguments, bind returns a new function with a bound this.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a prototype in JavaScript?",
+    "candidate_answer": "A prototype is an object from which other objects inherit properties and methods.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between classical inheritance and prototypal inheritance?",
+    "candidate_answer": "Classical inheritance uses classes and objects, prototypal inheritance uses objects as prototypes from which other objects inherit.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is strict mode in JavaScript?",
+    "candidate_answer": "Strict mode enforces stricter parsing and error handling in JavaScript, catching common coding mistakes.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are modules in JavaScript?",
+    "candidate_answer": "Modules allow splitting code into separate files and importing/exporting functions, objects, or variables.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a generator function?",
+    "candidate_answer": "Generators are functions that can pause and resume execution, returning multiple values over time.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is destructuring assignment?",
+    "candidate_answer": "Destructuring allows extracting values from arrays or objects into separate variables.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are template literals?",
+    "candidate_answer": "Template literals are strings allowing embedded expressions with backticks and ${} syntax.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between map, filter, and reduce?",
+    "candidate_answer": "map transforms array elements, filter returns elements meeting a condition, reduce accumulates a single value from array elements.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between synchronous and asynchronous errors?",
+    "candidate_answer": "Synchronous errors occur during execution, asynchronous errors occur in callbacks or promises.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between shallow copy and deep copy in JavaScript?",
+    "candidate_answer": "Shallow copy copies only the first-level properties, deep copy copies all nested objects and arrays.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between localStorage, sessionStorage, and cookies?",
+    "candidate_answer": "localStorage persists indefinitely, sessionStorage persists for the session, cookies can be sent to server with HTTP requests.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between event capturing and event bubbling?",
+    "candidate_answer": "Event capturing triggers events from the top to the target, bubbling triggers from the target up to the top.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are JavaScript symbols?",
+    "candidate_answer": "Symbols are unique and immutable primitive values used as object property keys.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between synchronous iteration and asynchronous iteration?",
+    "candidate_answer": "Synchronous iteration iterates over arrays normally, asynchronous iteration uses async/await to handle promises during iteration.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between a function declaration and a function expression?",
+    "candidate_answer": "Function declarations are hoisted, function expressions are not.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is memoization in JavaScript?",
+    "candidate_answer": "Memoization is an optimization technique that caches results of expensive function calls.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between Object.freeze and Object.seal?",
+    "candidate_answer": "Object.freeze prevents all changes to an object, Object.seal prevents adding or deleting properties but allows modifying existing ones.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between synchronous and asynchronous iteration?",
+    "candidate_answer": "Synchronous iteration iterates normally, asynchronous iteration handles promises during iteration.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are higher-order functions?",
+    "candidate_answer": "Higher-order functions accept other functions as arguments or return functions as results.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between call, apply, and bind?",
+    "candidate_answer": "call invokes a function with a given this and arguments, apply uses an array of arguments, bind returns a new function with bound this.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between mutable and immutable objects?",
+    "candidate_answer": "Mutable objects can be changed after creation, immutable objects cannot be changed once created.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between ES5 and ES6?",
+    "candidate_answer": "ES6 introduces features like let/const, arrow functions, template literals, destructuring, classes, and modules.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between synchronous and asynchronous errors?",
+    "candidate_answer": "Synchronous errors occur during execution, asynchronous errors occur in callbacks or promises.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between null and undefined?",
+    "candidate_answer": "null represents intentional absence of value, undefined means a variable is declared but not assigned.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What are template literals in JavaScript?",
+    "candidate_answer": "Template literals are strings allowing embedded expressions using backticks and ${} syntax.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is destructuring assignment?",
+    "candidate_answer": "Destructuring allows extracting values from arrays or objects into separate variables.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is the difference between map, filter, and reduce?",
+    "candidate_answer": "map transforms array elements, filter returns elements meeting a condition, reduce accumulates a single value from array elements.",
+    "score": 9.0
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a JavaScript module?",
+    "candidate_answer": "Modules allow splitting code into separate files and importing/exporting functions, objects, or variables.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is a generator function?",
+    "candidate_answer": "Generators are functions that can pause and resume execution, returning multiple values over time.",
+    "score": 8.5
+  },
+  {
+    "category": "JavaScript",
+    "question": "What is strict mode in JavaScript?",
+    "candidate_answer": "Strict mode enforces stricter parsing and error handling in JavaScript, catching common coding mistakes.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the difference between a process and a thread.",
+    "candidate_answer": "A process is an independent execution unit with its own memory, while a thread is a lightweight execution unit within a process sharing the same memory space.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is the difference between a stack and a queue?",
+    "candidate_answer": "A stack is a LIFO (Last In First Out) data structure, whereas a queue is a FIFO (First In First Out) data structure.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the concept of Big O notation.",
+    "candidate_answer": "Big O notation describes the time or space complexity of an algorithm in the worst-case scenario.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is the difference between synchronous and asynchronous programming?",
+    "candidate_answer": "Synchronous programming executes tasks sequentially, while asynchronous programming allows tasks to run concurrently without blocking the main thread.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the difference between a relational database and a NoSQL database.",
+    "candidate_answer": "Relational databases store structured data in tables with fixed schemas, while NoSQL databases store unstructured or semi-structured data in flexible formats like key-value, document, or graph.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What are design patterns? Name a few commonly used in software engineering.",
+    "candidate_answer": "Design patterns are reusable solutions to common software design problems. Examples include Singleton, Observer, Factory, and Strategy patterns.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is multithreading and why is it used?",
+    "candidate_answer": "Multithreading allows multiple threads to run concurrently within a process to improve performance and responsiveness in applications.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the SOLID principles in object-oriented programming.",
+    "candidate_answer": "SOLID stands for Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion — guiding principles for maintainable OOP design.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is the difference between a shallow copy and a deep copy?",
+    "candidate_answer": "A shallow copy copies only the first-level objects, whereas a deep copy duplicates all nested objects recursively.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is a race condition and how can it be prevented?",
+    "candidate_answer": "A race condition occurs when multiple threads access shared resources concurrently causing unpredictable results. It can be prevented using locks, semaphores, or other synchronization mechanisms.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the difference between TCP and UDP.",
+    "candidate_answer": "TCP is connection-oriented and guarantees delivery, whereas UDP is connectionless and does not guarantee delivery, suitable for fast communication.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is the difference between a linked list and an array?",
+    "candidate_answer": "Arrays provide constant-time access but fixed size, while linked lists allow dynamic memory allocation and efficient insertion/deletion but slower access.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is a hash table and how does it work?",
+    "candidate_answer": "A hash table stores key-value pairs and uses a hash function to compute an index for efficient insertion, deletion, and lookup.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain the difference between stack memory and heap memory.",
+    "candidate_answer": "Stack memory stores local variables and function calls, automatically managed; heap memory stores dynamically allocated objects, manually managed.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What are RESTful APIs and their key principles?",
+    "candidate_answer": "RESTful APIs use HTTP for communication, are stateless, support CRUD operations, and have resources identified by URLs.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain caching and why it is used in software systems.",
+    "candidate_answer": "Caching stores frequently accessed data in a faster storage layer to reduce latency and improve application performance.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is a deadlock and how can it be avoided?",
+    "candidate_answer": "A deadlock occurs when two or more processes wait indefinitely for each other’s resources. It can be avoided with resource ordering, timeouts, or deadlock detection.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "Explain polymorphism in object-oriented programming.",
+    "candidate_answer": "Polymorphism allows objects to be treated as instances of their parent class while exhibiting behavior defined in their subclass.",
+    "score": 8.5
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is the difference between abstract classes and interfaces?",
+    "candidate_answer": "Abstract classes can have implementation and state, while interfaces only declare methods for implementing classes.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What are microservices and why are they used?",
+    "candidate_answer": "Microservices are small, independent services communicating over APIs, used for scalability, maintainability, and faster deployments.",
+    "score": 9.0
+  },
+  {
+    "category": "Interview Questions",
+    "question": "What is CAP theorem in distributed systems?",
+    "candidate_answer": "CAP theorem states that a distributed system can provide only two of the following at the same time: Consistency, Availability, Partition tolerance.",
+    "score": 8.5
+  }
+]
