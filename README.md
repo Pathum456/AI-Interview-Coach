@@ -8,7 +8,7 @@ The AI Interview Coach is a web-based application designed to help users prepare
 ai-interview-coach
 ├── backend
     ├── app.py
-    ├── cheating)detection_model.py
+    ├── cheating_detection_model.py
     ├── dataset.json
     ├── model.py
 ├── index.html        # Main HTML document for the application
